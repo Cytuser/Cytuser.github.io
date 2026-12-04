@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Xiaoyang Chen"
+title                    : "Xiaoyang Chen | 陈晓阳"
 description              : "Ph.D. Student at SJTU"
 repository               : "Cytuser/Cytuser.github.io"
 google_scholar_stats_use_cdn : true
