@@ -21,8 +21,8 @@ I am currently a Ph.D. student at Shanghai Jiao Tong University (SJTU), advised 
 
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2026.12*: &nbsp;🎉🎉 <strong style="color: #224b8d;">DexMani</strong> is accepted by AAAI 2027
+- *2026.03*: &nbsp;🎉🎉 <strong style="color: #224b8d;">GPS</strong> is accepted as findings by CVPR 2026
 
 # 📝 Publications 
 
