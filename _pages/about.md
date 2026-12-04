@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I’m a Ph.D student in Shanghai Jiao Tong University (SJTU), under the supervision of Prof. Huadong Dai. My research lies at the intersection of robotics and embodied AI, centering on dexterous manipulation, tactile perception, and multimodal sensory fusion for contact-rich physical interaction.
+I am currently a Ph.D. student at Shanghai Jiao Tong University (SJTU), advised by Prof. Huadong Dai. My research lies at the intersection of robotics and embodied AI, with a primary focus on **dexterous manipulation**, **tactile perception**, and **multimodal sensory fusion**. Specifically, I am interested in how robots can integrate vision, touch, and proprioception to perceive fine-grained contact dynamics and acquire generalizable skills for complex contact-rich tasks in unstructured real-world environments.
 
 
 # 🔥 News
@@ -39,18 +39,3 @@ I’m a Ph.D student in Shanghai Jiao Tong University (SJTU), under the supervis
 </div>
 
 - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
-
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
-
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
