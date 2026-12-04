@@ -26,7 +26,7 @@ I am currently a Ph.D. student at Shanghai Jiao Tong University (SJTU), advised 
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 (Findings)</div><img src='images/500x300.png' alt="GPS" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 (Findings)</div><video src='images/gps_demo.mp4' poster='images/gps_poster.jpg' autoplay loop muted playsinline width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
 [GPS: Geometric Primary Structure for Articulated Parts Perception in Robot Manipulation](https://openaccess.thecvf.com/content/CVPR2026F/papers/Wu_Revisiting_Articulated_Parts_Perception_in_Robot_Manipulation_CVPRF_2026_paper.pdf)
