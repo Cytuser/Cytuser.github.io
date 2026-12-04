@@ -27,7 +27,7 @@ I am currently a Ph.D. student at Shanghai Jiao Tong University (SJTU), advised 
 # 📝 Publications 
 <p style="margin: -0.4em 0 0.5em 0; font-size: 0.9em; color: #666;">(<sup>*</sup> Equal contribution, <sup>†</sup> Corresponding author)</p>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/500x300.png' alt="DexMani" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/dexmani.png' alt="DexMani" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation](https://arxiv.org/abs/2608.00554)
@@ -39,7 +39,7 @@ I am currently a Ph.D. student at Shanghai Jiao Tong University (SJTU), advised 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='images/500x300.png' alt="Touch2Robot" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='images/touch2robot.png' alt="Touch2Robot" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Touch2Robot: Robot Touch in the Human Demonstration Loop](https://arxiv.org/abs/2609.24660)
