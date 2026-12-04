@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Xiaoyang Chen"
-description              : "Academic homepage of Xiaoyang Chen."
+description              : "Ph.D. Student at SJTU"
 repository               : "Cytuser/Cytuser.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -22,8 +22,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Xiaoyang Chen"
-  avatar           : "images/android-chrome-512x512.png"
-  bio              : "Shanghai Jiao Tong University"
+  avatar           : "images/cxy.png"
+  bio              : ""
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
