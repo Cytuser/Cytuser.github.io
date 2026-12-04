@@ -25,6 +25,31 @@ I am currently a Ph.D. student at Shanghai Jiao Tong University (SJTU), advised 
 - *2026.03*: &nbsp;🎉🎉 <strong style="color: #224b8d;">GPS</strong> is accepted as findings by CVPR 2026
 
 # 📝 Publications 
+<p style="margin: -0.4em 0 0.5em 0; font-size: 0.9em; color: #666;">(<sup>*</sup> Equal contribution, <sup>†</sup> Corresponding author)</p>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/500x300.png' alt="DexMani" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation](https://arxiv.org/abs/2608.00554)
+
+**Xiaoyang Chen**<sup>*</sup>, Shengcheng Luo<sup>*</sup>, Haoran Guo, Jiaming Jiang, Wanlin Li, Ziyuan Jiao<sup>†</sup>, Chenxi Xiao<sup>†</sup>
+
+[**Paper**](https://arxiv.org/abs/2608.00554) \| [**Project**](https://dexmani.github.io/) \| [**Code**](https://dexmani.github.io/)
+- Distills human visual-tactile demonstrations into contact-conditioned manipulability guidance for cross-embodiment dexterous rotation.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='images/500x300.png' alt="Touch2Robot" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Touch2Robot: Robot Touch in the Human Demonstration Loop](https://arxiv.org/abs/2609.24660)
+
+Shengcheng Luo<sup>*</sup>, **Xiaoyang Chen**<sup>*</sup>, Hong Ying<sup>*</sup>, Xiaoying Zhou<sup>*</sup>, Jiaming Jiang, Haoran Guo, Wanlin Li, Ziyuan Jiao<sup>†</sup>, Chenxi Xiao<sup>†</sup>
+
+[**Paper**](https://arxiv.org/abs/2609.24660) \| [**Project**](https://touch2robot.github.io/) \| [**Code**](https://touch2robot.github.io/)
+- Brings real-time robot touch feedback into the human demonstration loop for scalable and transferable dexterous manipulation data collection.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 (Findings)</div><video src='images/gps_demo.mp4' poster='images/gps_poster.jpg' autoplay loop muted playsinline width="100%"></video></div></div>
 <div class='paper-box-text' markdown="1">
